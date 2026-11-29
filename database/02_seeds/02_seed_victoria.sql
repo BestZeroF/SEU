@@ -1,6 +1,6 @@
 -- ============================================================================
 -- PROYECTO: Sistema de monitoreo de estacionamiento universitario (UPB)
--- ARCHIVO: script_victoria.sql (Población individual: 50 registros)
+-- ARCHIVO: 02_seed_victoria.sql (Población individual: 50 registros)
 -- DESCRIPCIÓN: Inserción de 50 registros utilizando subconsultas dinámicas para garantizar compatibilidad en la integración colaborativa.
 -- ============================================================================
 
